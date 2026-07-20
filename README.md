@@ -164,7 +164,7 @@ Todas as variáveis utilizam a versão 2 da camada de dados.
 A versão publicada do container GTM está disponível em:
 
 ```text
-gtm/gtm/GTM-PJW2MQW6_v2.json
+gtm/GTM-PJW2MQW6_v2.json
 ```
 
 O arquivo contém as tags, os acionadores e as variáveis utilizados na implementação.
