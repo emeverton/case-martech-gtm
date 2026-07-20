@@ -239,6 +239,12 @@ O acesso à propriedade do Google Analytics não é necessário para essa valida
 - Os links internos utilizam caminhos relativos para compatibilidade com o GitHub Pages.
 - O container foi validado antes da publicação.
 
+## Links do projeto
+
+- Site publicado: <https://emeverton.github.io/case-martech-gtm/>
+- Repositório: <https://github.com/emeverton/case-martech-gtm>
+- Versão alternativa com `gtag.js`: <https://github.com/emeverton/case-dp6-martech>
+
 ## Autor
 
 Everton
